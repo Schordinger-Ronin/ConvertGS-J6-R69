@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="810" viewBox="0 0 980 810" role="img" aria-labelledby="title desc">
+<title id="title">External 15-scene Stage 1 PSNR comparison (Full-Count vs 1M)</title>
+<desc id="desc">Each row uses Stage 1 J6 (1M) as zero. Full-Count J6 averaged +0.1054 dB across 15 scenes (DL3DV, Wanderland, ScanNet++).</desc>
+<rect width="980" height="810" rx="16" fill="#f8fafc"/>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="16" fill="#172a3a">
+<text x="26" y="41" font-size="26" font-weight="700" fill="#172a3a" text-anchor="start">Stage 1: Full-Count vs 1M PSNR change</text>
+<text x="952" y="40" font-size="17" font-weight="600" fill="#415a70" text-anchor="end">External 15 scenes  /  dB</text>
+<text x="26" y="73" font-size="17" font-weight="400" fill="#415a70" text-anchor="start">Each scene uses Stage 1 · J6 (1,000,000 points) as zero. Higher is better.</text>
+<line x1="27" x2="52" y1="108" y2="108" stroke="#087770" stroke-width="4"/>
+<circle cx="52" cy="108" r="5.5" fill="#087770"/>
+<text x="68" y="114" font-size="16" font-weight="600" fill="#087770" text-anchor="start">Stage 1 · Full-Count (keep original N)</text>
+<line x1="400" x2="400" y1="99" y2="117" stroke="#172a3a" stroke-width="3"/>
+<text x="415" y="114" font-size="16" font-weight="600" fill="#172a3a" text-anchor="start">Original 3DGS (30k)</text>
+<text x="950" y="153" font-size="15" font-weight="700" fill="#087770" text-anchor="end">Full − 1M</text>
+<text x="26" y="153" font-size="15" font-weight="700" fill="#415a70" text-anchor="start">Dataset / Scene</text>
+<rect x="16" y="165" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="239" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="313" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="387" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="461" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="535" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="609" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="683" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="720" width="948" height="40" rx="5" fill="#daefed"/>
+<line x1="245.0" x2="245.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="245.0" y="153" font-size="14" font-weight="500" fill="#415a70" text-anchor="middle">-0.5</text>
+<line x1="304.0" x2="304.0" y1="160" y2="760" stroke="#64748b" stroke-width="1.5"/>
+<text x="304.0" y="153" font-size="14" font-weight="500" fill="#415a70" text-anchor="middle">0</text>
+<line x1="363.0" x2="363.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="363.0" y="153" font-size="14" font-weight="500" fill="#415a70" text-anchor="middle">+0.5</text>
+<line x1="422.0" x2="422.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="422.0" y="153" font-size="14" font-weight="500" fill="#415a70" text-anchor="middle">+1.0</text>
+<line x1="481.0" x2="481.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="481.0" y="153" font-size="14" font-weight="500" fill="#415a70" text-anchor="middle">+1.5</text>
+<line x1="540.0" x2="540.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="540.0" y="153" font-size="14" font-weight="500" fill="#415a70" text-anchor="middle">+2.0</text>
+<line x1="599.0" x2="599.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="599.0" y="153" font-size="14" font-weight="500" fill="#415a70" text-anchor="middle">+2.5</text>
+<line x1="658.0" x2="658.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="658.0" y="153" font-size="14" font-weight="500" fill="#415a70" text-anchor="middle">+3.0</text>
+<line x1="717.0" x2="717.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="717.0" y="153" font-size="14" font-weight="500" fill="#415a70" text-anchor="middle">+3.5</text>
+<line x1="776.0" x2="776.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="776.0" y="153" font-size="14" font-weight="500" fill="#415a70" text-anchor="middle">+4.0</text>
+<line x1="835.0" x2="835.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="835.0" y="153" font-size="14" font-weight="500" fill="#415a70" text-anchor="middle">+4.5</text>
+<text x="26" y="189" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">DL3DV · c13888f47d</text>
+<line x1="304.0" x2="314.11" y1="183" y2="183" stroke="#087770" stroke-width="4"/>
+<circle cx="314.11" cy="183" r="5.5" fill="#087770"/>
+<line x1="381.67" x2="381.67" y1="174" y2="192" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="189" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.0857</text>
+<text x="26" y="226" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">DL3DV · c0ef7bf747</text>
+<line x1="304.0" x2="312.96" y1="220" y2="220" stroke="#087770" stroke-width="4"/>
+<circle cx="312.96" cy="220" r="5.5" fill="#087770"/>
+<line x1="427.2" x2="427.2" y1="211" y2="229" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="226" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.0759</text>
+<text x="26" y="263" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">DL3DV · c358c0adef</text>
+<line x1="304.0" x2="312.52" y1="257" y2="257" stroke="#087770" stroke-width="4"/>
+<circle cx="312.52" cy="257" r="5.5" fill="#087770"/>
+<line x1="513.27" x2="513.27" y1="248" y2="266" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="263" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.0722</text>
+<text x="26" y="300" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">DL3DV · b0c4613d6c</text>
+<line x1="304.0" x2="324.56" y1="294" y2="294" stroke="#087770" stroke-width="4"/>
+<circle cx="324.56" cy="294" r="5.5" fill="#087770"/>
+<line x1="698.92" x2="698.92" y1="285" y2="303" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="300" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.1742</text>
+<text x="26" y="337" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">DL3DV · 7da3db9905</text>
+<line x1="304.0" x2="309.23" y1="331" y2="331" stroke="#087770" stroke-width="4"/>
+<circle cx="309.23" cy="331" r="5.5" fill="#087770"/>
+<line x1="415.83" x2="415.83" y1="322" y2="340" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="337" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.0443</text>
+<text x="26" y="374" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">Wanderland · W01</text>
+<line x1="304.0" x2="303.86" y1="368" y2="368" stroke="#087770" stroke-width="4"/>
+<circle cx="303.86" cy="368" r="5.5" fill="#087770"/>
+<line x1="319.51" x2="319.51" y1="359" y2="377" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="374" font-size="16" font-weight="700" fill="#087770" text-anchor="end">-0.0012</text>
+<text x="26" y="411" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">Wanderland · W03</text>
+<line x1="304.0" x2="321.21" y1="405" y2="405" stroke="#087770" stroke-width="4"/>
+<circle cx="321.21" cy="405" r="5.5" fill="#087770"/>
+<line x1="571.97" x2="571.97" y1="396" y2="414" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="411" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.1458</text>
+<text x="26" y="448" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">Wanderland · W05</text>
+<line x1="304.0" x2="348.96" y1="442" y2="442" stroke="#087770" stroke-width="4"/>
+<circle cx="348.96" cy="442" r="5.5" fill="#087770"/>
+<line x1="469.55" x2="469.55" y1="433" y2="451" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="448" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.3810</text>
+<text x="26" y="485" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">Wanderland · W06</text>
+<line x1="304.0" x2="315.37" y1="479" y2="479" stroke="#087770" stroke-width="4"/>
+<circle cx="315.37" cy="479" r="5.5" fill="#087770"/>
+<line x1="283.25" x2="283.25" y1="470" y2="488" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="485" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.0964</text>
+<text x="26" y="522" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">Wanderland · W02</text>
+<line x1="304.0" x2="322.53" y1="516" y2="516" stroke="#087770" stroke-width="4"/>
+<circle cx="322.53" cy="516" r="5.5" fill="#087770"/>
+<line x1="451.64" x2="451.64" y1="507" y2="525" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="522" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.1570</text>
+<text x="26" y="559" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">ScanNet++ · 4117a4f02c</text>
+<line x1="304.0" x2="309.36" y1="553" y2="553" stroke="#087770" stroke-width="4"/>
+<circle cx="309.36" cy="553" r="5.5" fill="#087770"/>
+<line x1="771.55" x2="771.55" y1="544" y2="562" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="559" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.0454</text>
+<text x="26" y="596" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">ScanNet++ · 7e7cd69a59</text>
+<line x1="304.0" x2="309.58" y1="590" y2="590" stroke="#087770" stroke-width="4"/>
+<circle cx="309.58" cy="590" r="5.5" fill="#087770"/>
+<line x1="490.2" x2="490.2" y1="581" y2="599" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="596" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.0473</text>
+<text x="26" y="633" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">ScanNet++ · 4422722c49</text>
+<line x1="304.0" x2="313.35" y1="627" y2="627" stroke="#087770" stroke-width="4"/>
+<circle cx="313.35" cy="627" r="5.5" fill="#087770"/>
+<line x1="425.21" x2="425.21" y1="618" y2="636" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="633" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.0792</text>
+<text x="26" y="670" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">ScanNet++ · e4007ff6b5</text>
+<line x1="304.0" x2="314.83" y1="664" y2="664" stroke="#087770" stroke-width="4"/>
+<circle cx="314.83" cy="664" r="5.5" fill="#087770"/>
+<line x1="691.73" x2="691.73" y1="655" y2="673" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="670" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.0917</text>
+<text x="26" y="707" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">ScanNet++ · 99fa5c25e1</text>
+<line x1="304.0" x2="314.19" y1="701" y2="701" stroke="#087770" stroke-width="4"/>
+<circle cx="314.19" cy="701" r="5.5" fill="#087770"/>
+<line x1="381.59" x2="381.59" y1="692" y2="710" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="707" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.0864</text>
+<text x="26" y="745" font-size="16.5" font-weight="700" fill="#172a3a" text-anchor="start">Mean (15 scenes)</text>
+<line x1="304.0" x2="316.44" y1="739" y2="739" stroke="#087770" stroke-width="4"/>
+<circle cx="316.44" cy="739" r="5.5" fill="#087770"/>
+<line x1="486.21" x2="486.21" y1="730" y2="748" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="745" font-size="16.5" font-weight="700" fill="#087770" text-anchor="end">+0.1054</text>
+<text x="26" y="791" font-size="14.5" font-weight="400" fill="#415a70" text-anchor="start">5 DL3DV + 5 Wanderland + 5 ScanNet++ scenes (1.5M–3.0M original Gaussians, mean 2,135,203).</text>
+</g>
+</svg>
