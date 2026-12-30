@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="800" viewBox="0 0 980 800" role="img" aria-labelledby="title desc">
+<title id="title">Change in PSNR relative to Stage 1 on 15 scenes</title>
+<desc id="desc">Each row uses that scene’s J6 as zero. Frozen R69 averaged +0.7366 dB, original 3DGS +0.9586 dB. R69 improved on J6 in all 15 scenes.</desc>
+<rect width="980" height="800" rx="16" fill="#f8fafc"/>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="17" fill="#172a3a">
+<text x="26" y="41" font-size="28" font-weight="700" fill="#172a3a" text-anchor="start">PSNR change from Stage 1</text>
+<text x="952" y="40" font-size="18" font-weight="600" fill="#415a70" text-anchor="end">15 scenes  /  dB</text>
+<text x="26" y="74" font-size="18" font-weight="400" fill="#415a70" text-anchor="start">Each scene uses its own J6 score as zero. Higher is better.</text>
+<line x1="27" x2="52" y1="108" y2="108" stroke="#087770" stroke-width="4"/>
+<circle cx="52" cy="108" r="5.5" fill="#087770"/>
+<text x="68" y="114" font-size="17" font-weight="600" fill="#087770" text-anchor="start">Frozen R69</text>
+<line x1="228" x2="228" y1="99" y2="117" stroke="#172a3a" stroke-width="3"/>
+<text x="243" y="114" font-size="17" font-weight="600" fill="#172a3a" text-anchor="start">Original 3DGS</text>
+<text x="950" y="153" font-size="16" font-weight="700" fill="#087770" text-anchor="end">R69 − J6</text>
+<text x="26" y="153" font-size="16" font-weight="700" fill="#415a70" text-anchor="start">Scene</text>
+<rect x="16" y="165" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="239" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="313" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="387" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="461" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="535" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="609" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="683" width="948" height="36" rx="5" fill="#eef3f7"/>
+<rect x="16" y="720" width="948" height="40" rx="5" fill="#daefed"/>
+<line x1="196.0" x2="196.0" y1="160" y2="760" stroke="#64748b" stroke-width="1.5"/>
+<text x="196.0" y="153" font-size="15" font-weight="500" fill="#415a70" text-anchor="middle">0</text>
+<line x1="292.0" x2="292.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="292.0" y="153" font-size="15" font-weight="500" fill="#415a70" text-anchor="middle">+0.5</text>
+<line x1="388.0" x2="388.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="388.0" y="153" font-size="15" font-weight="500" fill="#415a70" text-anchor="middle">+1.0</text>
+<line x1="484.0" x2="484.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="484.0" y="153" font-size="15" font-weight="500" fill="#415a70" text-anchor="middle">+1.5</text>
+<line x1="580.0" x2="580.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="580.0" y="153" font-size="15" font-weight="500" fill="#415a70" text-anchor="middle">+2.0</text>
+<line x1="676.0" x2="676.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="676.0" y="153" font-size="15" font-weight="500" fill="#415a70" text-anchor="middle">+2.5</text>
+<line x1="772.0" x2="772.0" y1="160" y2="760" stroke="#d6dfe9" stroke-width="1"/>
+<text x="772.0" y="153" font-size="15" font-weight="500" fill="#415a70" text-anchor="middle">+3.0</text>
+<text x="26" y="189" font-size="17" font-weight="500" fill="#172a3a" text-anchor="start">Train</text>
+<line x1="196" x2="372.87" y1="183" y2="183" stroke="#087770" stroke-width="4"/>
+<circle cx="372.87" cy="183" r="5.5" fill="#087770"/>
+<line x1="408.77" x2="408.77" y1="174" y2="192" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="189" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+0.9212</text>
+<text x="26" y="226" font-size="17" font-weight="500" fill="#172a3a" text-anchor="start">Counter</text>
+<line x1="196" x2="349.26" y1="220" y2="220" stroke="#087770" stroke-width="4"/>
+<circle cx="349.26" cy="220" r="5.5" fill="#087770"/>
+<line x1="389.02" x2="389.02" y1="211" y2="229" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="226" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+0.7982</text>
+<text x="26" y="263" font-size="17" font-weight="500" fill="#172a3a" text-anchor="start">Bonsai</text>
+<line x1="196" x2="404.65" y1="257" y2="257" stroke="#087770" stroke-width="4"/>
+<circle cx="404.65" cy="257" r="5.5" fill="#087770"/>
+<line x1="593.81" x2="593.81" y1="248" y2="266" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="263" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+1.0867</text>
+<text x="26" y="300" font-size="17" font-weight="500" fill="#172a3a" text-anchor="start">Room</text>
+<line x1="196" x2="299.22" y1="294" y2="294" stroke="#087770" stroke-width="4"/>
+<circle cx="299.22" cy="294" r="5.5" fill="#087770"/>
+<line x1="362.85" x2="362.85" y1="285" y2="303" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="300" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+0.5376</text>
+<text x="26" y="337" font-size="17" font-weight="500" fill="#172a3a" text-anchor="start">Kitchen</text>
+<line x1="196" x2="403.21" y1="331" y2="331" stroke="#087770" stroke-width="4"/>
+<circle cx="403.21" cy="331" r="5.5" fill="#087770"/>
+<line x1="524.6" x2="524.6" y1="322" y2="340" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="337" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+1.0792</text>
+<text x="26" y="374" font-size="17" font-weight="500" fill="#172a3a" text-anchor="start">Playground</text>
+<line x1="196" x2="396.02" y1="368" y2="368" stroke="#087770" stroke-width="4"/>
+<circle cx="396.02" cy="368" r="5.5" fill="#087770"/>
+<line x1="357.38" x2="357.38" y1="359" y2="377" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="374" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+1.0418</text>
+<text x="26" y="411" font-size="17" font-weight="500" fill="#172a3a" text-anchor="start">Playroom</text>
+<line x1="196" x2="271.27" y1="405" y2="405" stroke="#087770" stroke-width="4"/>
+<circle cx="271.27" cy="405" r="5.5" fill="#087770"/>
+<line x1="169.81" x2="169.81" y1="396" y2="414" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="411" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+0.3920</text>
+<text x="26" y="448" font-size="17" font-weight="500" fill="#172a3a" text-anchor="start">Church</text>
+<line x1="196" x2="445.1" y1="442" y2="442" stroke="#087770" stroke-width="4"/>
+<circle cx="445.1" cy="442" r="5.5" fill="#087770"/>
+<line x1="529.16" x2="529.16" y1="433" y2="451" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="448" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+1.2974</text>
+<text x="26" y="485" font-size="17" font-weight="500" fill="#172a3a" text-anchor="start">Truck</text>
+<line x1="196" x2="331.99" y1="479" y2="479" stroke="#087770" stroke-width="4"/>
+<circle cx="331.99" cy="479" r="5.5" fill="#087770"/>
+<line x1="424.08" x2="424.08" y1="470" y2="488" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="485" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+0.7083</text>
+<text x="26" y="522" font-size="17" font-weight="500" fill="#172a3a" text-anchor="start">DrJohnson</text>
+<line x1="196" x2="329.59" y1="516" y2="516" stroke="#087770" stroke-width="4"/>
+<circle cx="329.59" cy="516" r="5.5" fill="#087770"/>
+<line x1="269.63" x2="269.63" y1="507" y2="525" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="522" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+0.6958</text>
+<text x="26" y="559" font-size="17" font-weight="500" fill="#172a3a" text-anchor="start">Flowers</text>
+<line x1="196" x2="262.64" y1="553" y2="553" stroke="#087770" stroke-width="4"/>
+<circle cx="262.64" cy="553" r="5.5" fill="#087770"/>
+<line x1="275.49" x2="275.49" y1="544" y2="562" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="559" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+0.3471</text>
+<text x="26" y="596" font-size="17" font-weight="500" fill="#172a3a" text-anchor="start">Treehill</text>
+<line x1="196" x2="277.79" y1="590" y2="590" stroke="#087770" stroke-width="4"/>
+<circle cx="277.79" cy="590" r="5.5" fill="#087770"/>
+<line x1="238.77" x2="238.77" y1="581" y2="599" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="596" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+0.4260</text>
+<text x="26" y="633" font-size="17" font-weight="500" fill="#172a3a" text-anchor="start">Stump</text>
+<line x1="196" x2="275.98" y1="627" y2="627" stroke="#087770" stroke-width="4"/>
+<circle cx="275.98" cy="627" r="5.5" fill="#087770"/>
+<line x1="357.48" x2="357.48" y1="618" y2="636" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="633" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+0.4166</text>
+<text x="26" y="670" font-size="17" font-weight="500" fill="#172a3a" text-anchor="start">Garden</text>
+<line x1="196" x2="338.6" y1="664" y2="664" stroke="#087770" stroke-width="4"/>
+<circle cx="338.6" cy="664" r="5.5" fill="#087770"/>
+<line x1="406.01" x2="406.01" y1="655" y2="673" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="670" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+0.7427</text>
+<text x="26" y="707" font-size="17" font-weight="500" fill="#172a3a" text-anchor="start">Bicycle</text>
+<line x1="196" x2="303.1" y1="701" y2="701" stroke="#087770" stroke-width="4"/>
+<circle cx="303.1" cy="701" r="5.5" fill="#087770"/>
+<line x1="393.83" x2="393.83" y1="692" y2="710" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="707" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+0.5578</text>
+<text x="26" y="744" font-size="17" font-weight="700" fill="#172a3a" text-anchor="start">Mean</text>
+<line x1="196" x2="337.42" y1="738" y2="738" stroke="#087770" stroke-width="4"/>
+<circle cx="337.42" cy="738" r="5.5" fill="#087770"/>
+<line x1="380.05" x2="380.05" y1="729" y2="747" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="744" font-size="17" font-weight="700" fill="#087770" text-anchor="end">+0.7366</text>
+<text x="26" y="789" font-size="15" font-weight="400" fill="#415a70" text-anchor="start">One million Gaussians per WSR output. Original 3DGS retains its full point count.</text>
+</g>
+</svg>
