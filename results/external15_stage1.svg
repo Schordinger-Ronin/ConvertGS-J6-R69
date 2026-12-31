@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="980" height="810" viewBox="0 0 980 810" role="img" aria-labelledby="title desc">
 <title id="title">External 15-scene Stage 1 PSNR comparison (Full-Count vs 1M)</title>
-<desc id="desc">Each row uses Stage 1 J6 (1M) as zero. Full-Count J6 averaged +0.1054 dB across 15 scenes (DL3DV, Wanderland, ScanNet++).</desc>
+<desc id="desc">Each row uses Stage 1 J6 (1M) as zero. Full-Count J6 averaged +0.1042 dB across 15 scenes (DL3DV, Wanderland, ScanNet++).</desc>
 <rect width="980" height="810" rx="16" fill="#f8fafc"/>
 <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" font-size="16" fill="#172a3a">
 <text x="26" y="41" font-size="26" font-weight="700" fill="#172a3a" text-anchor="start">Stage 1: Full-Count vs 1M PSNR change</text>
@@ -60,15 +60,15 @@
 <line x1="513.27" x2="513.27" y1="248" y2="266" stroke="#172a3a" stroke-width="3"/>
 <text x="950" y="263" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.0722</text>
 <text x="26" y="300" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">DL3DV · b0c4613d6c</text>
-<line x1="304.0" x2="324.56" y1="294" y2="294" stroke="#087770" stroke-width="4"/>
-<circle cx="324.56" cy="294" r="5.5" fill="#087770"/>
-<line x1="698.92" x2="698.92" y1="285" y2="303" stroke="#172a3a" stroke-width="3"/>
-<text x="950" y="300" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.1742</text>
+<line x1="304.0" x2="322.43" y1="294" y2="294" stroke="#087770" stroke-width="4"/>
+<circle cx="322.43" cy="294" r="5.5" fill="#087770"/>
+<line x1="700.91" x2="700.91" y1="285" y2="303" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="300" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.1562</text>
 <text x="26" y="337" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">DL3DV · 7da3db9905</text>
-<line x1="304.0" x2="309.23" y1="331" y2="331" stroke="#087770" stroke-width="4"/>
-<circle cx="309.23" cy="331" r="5.5" fill="#087770"/>
-<line x1="415.83" x2="415.83" y1="322" y2="340" stroke="#172a3a" stroke-width="3"/>
-<text x="950" y="337" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.0443</text>
+<line x1="304.0" x2="309.2" y1="331" y2="331" stroke="#087770" stroke-width="4"/>
+<circle cx="309.2" cy="331" r="5.5" fill="#087770"/>
+<line x1="414.3" x2="414.3" y1="322" y2="340" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="337" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.0441</text>
 <text x="26" y="374" font-size="15.5" font-weight="500" fill="#172a3a" text-anchor="start">Wanderland · W01</text>
 <line x1="304.0" x2="303.86" y1="368" y2="368" stroke="#087770" stroke-width="4"/>
 <circle cx="303.86" cy="368" r="5.5" fill="#087770"/>
@@ -120,10 +120,10 @@
 <line x1="381.59" x2="381.59" y1="692" y2="710" stroke="#172a3a" stroke-width="3"/>
 <text x="950" y="707" font-size="16" font-weight="700" fill="#087770" text-anchor="end">+0.0864</text>
 <text x="26" y="745" font-size="16.5" font-weight="700" fill="#172a3a" text-anchor="start">Mean (15 scenes)</text>
-<line x1="304.0" x2="316.44" y1="739" y2="739" stroke="#087770" stroke-width="4"/>
-<circle cx="316.44" cy="739" r="5.5" fill="#087770"/>
-<line x1="486.21" x2="486.21" y1="730" y2="748" stroke="#172a3a" stroke-width="3"/>
-<text x="950" y="745" font-size="16.5" font-weight="700" fill="#087770" text-anchor="end">+0.1054</text>
-<text x="26" y="791" font-size="14.5" font-weight="400" fill="#415a70" text-anchor="start">5 DL3DV + 5 Wanderland + 5 ScanNet++ scenes (1.5M–3.0M original Gaussians, mean 2,135,203).</text>
+<line x1="304.0" x2="316.3" y1="739" y2="739" stroke="#087770" stroke-width="4"/>
+<circle cx="316.3" cy="739" r="5.5" fill="#087770"/>
+<line x1="486.24" x2="486.24" y1="730" y2="748" stroke="#172a3a" stroke-width="3"/>
+<text x="950" y="745" font-size="16.5" font-weight="700" fill="#087770" text-anchor="end">+0.1042</text>
+<text x="26" y="791" font-size="14.5" font-weight="400" fill="#415a70" text-anchor="start">5 DL3DV + 5 Wanderland + 5 ScanNet++ scenes (1.5M–3.0M original Gaussians, mean 2,134,051).</text>
 </g>
 </svg>
